@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Kata</h1>
-<h3 align="center">A Marketeer learning AI vibe coding</h3>
+<h1 align="center">Hi welcome👋, I'm Kata</h1>
+<h3 align="center">A Marketer building web apps with AI</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kokkonendesign&label=Profile%20views&color=0e75b6&style=flat" alt="kokkonendesign" /> </p>
 
