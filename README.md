@@ -15,4 +15,5 @@
 <a href="https://gemini.google.com" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/googlegemini" alt="gemini" width="40" height="40"/></a>
 <a href="https://lovable.dev" target="_blank" rel="noreferrer"><img src="https://lovable.dev/favicon.svg" alt="lovable" width="40" height="40"/></a>
 <a href="https://elevenlabs.io" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/elevenlabs/8b949e" alt="elevenlabs" width="40" height="40"/></a>
+<a href="https://www.capcut.com" target="_blank" rel="noreferrer"><img src="capcut.png" alt="capcut" width="40" height="40"/></a>
 </p>
