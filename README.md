@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.png" alt="think, plan, execute" width="100%" /></p>
+<p align="center"><img src="banner.jpg" alt="Beach waves" width="100%" /></p>
 
 <h1 align="center">Hi welcome👋, I'm Kata</h1>
 <h3 align="center">A Marketer building web apps with AI</h3>
